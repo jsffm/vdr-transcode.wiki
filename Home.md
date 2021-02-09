@@ -153,6 +153,6 @@ vdr-transcode {
     hevc : x() { /bin/echo -vc hevc > $1/vt.conf; }; x
     inf : x() { /usr/local/bin/vt -i $1 --inf; }; x
     }</pre>
-## LInks
+## Links
 
 https://www.vdr-portal.de/forum/index.php?thread/133225-vdr-transcode-swiss-knife-for-transcoding/
