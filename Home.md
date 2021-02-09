@@ -28,15 +28,15 @@ vt parameter
  -h  # this
 Input
  -i &lt;file>|vdr|dvd[:<track>]|<http> # default vdr
- -dvd <path>
- -BD <path>    # AVCHD
- -tr <track>   # DVD or AVCHD track
- -va <seconds> # add video at end, only ts
+ -dvd &lt;path>
+ -BD &lt;path>    # AVCHD
+ -tr &lt;track>   # DVD or AVCHD track
+ -va &lt;seconds> # add video at end, only ts
 Output
  -o vdr|mp4|mkv|ts|mp3 # default vdr
- -t <n>       # length in seconds
- -ss <position>
- -to <position>
+ -t &lt;n>       # length in seconds
+ -ss &lt;position>
+ -to &lt;position>
  --streams
  --inf
  --stat       # status
@@ -49,16 +49,16 @@ Video
  -vc1 copy|h264|hevc
  -vp8 copy|h264|hevc
  -vp9 copy|h264|hevc
- -vc|-vcodec <codec> # overwrites -h264|-hevc|-mpeg2
- -r <n>           # fps
- -b <n>           # constant bitrate for mp3, h264_omx
- -vf <filter>     # video filter
- -maxr <fps>      # max bitrate
- -crop <w:h>
+ -vc|-vcodec &lt;codec> # overwrites -h264|-hevc|-mpeg2
+ -r &lt;n>           # fps
+ -b &lt;n>           # constant bitrate for mp3, h264_omx
+ -vf &lt;filter>     # video filter
+ -maxr &lt;fps>      # max bitrate
+ -crop &lt;w:h>
  --LB             # -vf crop=iw:ih/4*3 -aspect 16:9
- -zoom <factor>   # crop=iw/<factor>:ih/<factor>
- -scale <w:h>|hd720|hd1080|qhd
- -aspect <aspect> # 16:9|4:3
+ -zoom &lt;factor>   # crop=iw/<factor>:ih/<factor>
+ -scale &lt;w:h>|hd720|hd1080|qhd
+ -aspect &lt;aspect> # 16:9|4:3
  --nohw           # no hardwaredecoding
 Audio
  -ac3 copy|eac3|aac|aac_he|aac_he_v2|opus
@@ -67,10 +67,10 @@ Audio
  -dts copy|ac3|eac3|aac|opus
  -mp2 copy|aac|aac_he|aac_he_v2|opus
  -mp3 copy|aac
- -sel <n-n,n>     # audio, subtitle stream select
+ -sel &lt;n-n,n>     # audio, subtitle stream select
  --selb           # select best audio track
- -vol <factor>|<stream>=<factor> # Volume
- -lang <str>=<lang>[,<str>=<lang>]
+ -vol &lt;factor>|&lt;stream>=&lt;factor> # Volume
+ -lang &lt;str>=&lt;lang>[,&lt;str>=&lt;lang>]
 Automation
  --as &             # server start, search pathes in /etc/vdr-transcode-s.conf
  --ak               # server stop
@@ -82,18 +82,18 @@ Configuration /etc/vdr-transcode.conf
  -o vdr|mp4|mkv      # default vdr
  -aac_stereo_br|-aac_br <br> # default 96k
  -aac_6ch_br <br>    # default 256k
- -aac_vbr <1-5>
- -opus_br <kbit>     # 2ch br in kbit default 64
- -g <n>           # goplength default 50
- -crf <n>         # quality h264 default 21, < = better
- -quality <n>     # vaapi h264 quality
- -cq <n>          # quality hevc default 28, < = better
- -gq <n>          # quality vp8 default 30, < = better
+ -aac_vbr &lt;1-5>
+ -opus_br &lt;kbit>     # 2ch br in kbit default 64
+ -g &lt;n>           # goplength default 50
+ -crf &lt;n>         # quality h264 default 21, < = better
+ -quality &lt;n>     # vaapi h264 quality
+ -cq &lt;n>          # quality hevc default 28, < = better
+ -gq &lt;n>          # quality vp8 default 30, < = better
  -h264enc libx264|h264_nvenc|h264_vaapi|h264_omx
- -h264_level <level> # default 4.1
+ -h264_level &lt;level> # default 4.1
  -h264_br         # bitrate for h264_omx, -b works too
  -hevcenc hevc_nvenc|hevc_vaapi|libx265|libkvazaar
- -hevc_level <level>
+ -hevc_level &lt;level>
  -aaclib aac|libfdk_aac|libfaac # default aac
  -hwaccel cuvid|vaapi|vdpau
  -vdr <path_to_vdr>
