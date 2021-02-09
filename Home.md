@@ -27,7 +27,7 @@ gentoo vdr-2.4.5 # vt -h
 vt parameter
  -h  # this
 Input
- -i &lt;file>|vdr|dvd[:<track>]|<http> # default vdr
+ -i &lt;file>|vdr|dvd[:&lt;track>]|&lt;http> # default vdr
  -dvd &lt;path>
  -BD &lt;path>    # AVCHD
  -tr &lt;track>   # DVD or AVCHD track
@@ -56,7 +56,7 @@ Video
  -maxr &lt;fps>      # max bitrate
  -crop &lt;w:h>
  --LB             # -vf crop=iw:ih/4*3 -aspect 16:9
- -zoom &lt;factor>   # crop=iw/<factor>:ih/<factor>
+ -zoom &lt;factor>   # crop=iw/&lt;factor>:ih/&lt;factor>
  -scale &lt;w:h>|hd720|hd1080|qhd
  -aspect &lt;aspect> # 16:9|4:3
  --nohw           # no hardwaredecoding
@@ -74,21 +74,21 @@ Audio
 Automation
  --as &             # server start, search pathes in /etc/vdr-transcode-s.conf
  --ak               # server stop
- --conf <parameter> # mark for processing
+ --conf &lt;parameter> # mark for processing
  --alog             # process log
  --aq               # process queue
  --ac               # check processed
 Configuration /etc/vdr-transcode.conf
  -o vdr|mp4|mkv      # default vdr
- -aac_stereo_br|-aac_br <br> # default 96k
- -aac_6ch_br <br>    # default 256k
+ -aac_stereo_br|-aac_br &lt;br> # default 96k
+ -aac_6ch_br &lt;br>    # default 256k
  -aac_vbr &lt;1-5>
  -opus_br &lt;kbit>     # 2ch br in kbit default 64
  -g &lt;n>           # goplength default 50
- -crf &lt;n>         # quality h264 default 21, < = better
+ -crf &lt;n>         # quality h264 default 21, &lt; = better
  -quality &lt;n>     # vaapi h264 quality
- -cq &lt;n>          # quality hevc default 28, < = better
- -gq &lt;n>          # quality vp8 default 30, < = better
+ -cq &lt;n>          # quality hevc default 28, &lt; = better
+ -gq &lt;n>          # quality vp8 default 30, &lt; = better
  -h264enc libx264|h264_nvenc|h264_vaapi|h264_omx
  -h264_level &lt;level> # default 4.1
  -h264_br         # bitrate for h264_omx, -b works too
