@@ -96,11 +96,11 @@ Configuration /etc/vdr-transcode.conf
  -hevc_level &lt;level>
  -aaclib aac|libfdk_aac|libfaac # default aac
  -hwaccel cuvid|vaapi|vdpau
- -vdr <path_to_vdr>
- -ffmpeg <path_to_ffmpeg>
- -ffprobe <path_to_ffprobe>
- -mark <mark>     # mark at the end of transcoded recordings
- -odir <path>     # output directory</pre>
+ -vdr &lt;path_to_vdr>
+ -ffmpeg &lt;path_to_ffmpeg>
+ -ffprobe &lt;path_to_ffprobe>
+ -mark &lt;mark>     # mark at the end of transcoded recordings
+ -odir &lt;path>     # output directory</pre>
 Das sieht erst mal kompliziert aus, ist aber ganz einfach (Eingabe für vdr-Aufnahmen im Aufnahmeverzeichnis):
 
 Eine vdr-Aufzeichnung nach mp4 exportieren: (Standard-Eingabe ist vdr)
