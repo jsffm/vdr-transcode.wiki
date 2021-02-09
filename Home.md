@@ -27,7 +27,7 @@ gentoo vdr-2.4.5 # vt -h
 vt parameter
  -h  # this
 Input
- -i <file>|vdr|dvd[:<track>]|<http> # default vdr
+ -i &lt;file>|vdr|dvd[:<track>]|<http> # default vdr
  -dvd <path>
  -BD <path>    # AVCHD
  -tr <track>   # DVD or AVCHD track
