@@ -102,6 +102,7 @@ Configuration /etc/vdr-transcode.conf
  -opus_br &lt;kbit>     # 2ch br in kbit default 64
  -aaclib aac|libfdk_aac|libfaac # default aac
  other 
+ -o vdr|mp4|mkv|ts|mp3 # default vdr
  -vdr &lt;path_to_vdr>
  -ffmpeg &lt;path_to_ffmpeg>
  -ffprobe &lt;path_to_ffprobe>
