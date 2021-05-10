@@ -94,13 +94,13 @@ Configuration /etc/vdr-transcode.conf
  -hevc_level &lt;level>
  -hevc_profile &lt;profile>     # main|main10
  -pix_fmt &lt;pix_fmt>          # e.g. yuv420p
+ -hwaccel cuvid|vaapi|vdpau
  audio configuration
  -aac_stereo_br|-aac_br &lt;br> # default 96k
  -aac_6ch_br &lt;br>    # default 256k
  -aac_vbr &lt;1-5>
  -opus_br &lt;kbit>     # 2ch br in kbit default 64
  -aaclib aac|libfdk_aac|libfaac # default aac
- -hwaccel cuvid|vaapi|vdpau
  other 
  -vdr &lt;path_to_vdr>
  -ffmpeg &lt;path_to_ffmpeg>
