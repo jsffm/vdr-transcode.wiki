@@ -102,7 +102,6 @@ Configuration /etc/vdr-transcode.conf
  -aaclib aac|libfdk_aac|libfaac # default aac
  -hwaccel cuvid|vaapi|vdpau
  other 
- -o vdr|mp4|mkv      # default vdr
  -vdr &lt;path_to_vdr>
  -ffmpeg &lt;path_to_ffmpeg>
  -ffprobe &lt;path_to_ffprobe>
