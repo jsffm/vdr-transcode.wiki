@@ -25,13 +25,14 @@ Folgende Parameter sind implementiert:
 <pre>
 gentoo vdr-2.4.5 # vt -h
 vt parameter
- -h  # this
+ -h <-v|-a> # this
 Input
  -i &lt;file>|vdr|dvd[:&lt;track>]|&lt;http> # default vdr
  -dvd &lt;path>
  -BD &lt;path>    # AVCHD
  -tr &lt;track>   # DVD or AVCHD track
  -va &lt;seconds> # add video at end, only ts
+ -ia &lt;file>|&lt;http> # second audio source
 Output
  -o vdr|mp4|mkv|ts|mp3 # default vdr
  -t &lt;n>       # length in seconds
@@ -42,13 +43,13 @@ Output
  --stat       # status
  --diag
 Video
- -h264 copy|h264|hevc|vp8|vp9
- -hevc copy|h264|hevc
- -mpeg2 copy|h264|hevc|vp8|vp9
- -mpeg4 copy|h264|hevc
- -vc1 copy|h264|hevc
- -vp8 copy|h264|hevc
- -vp9 copy|h264|hevc
+ -h264 copy|h264|hevc|vp8|vp9|mpeg2
+ -hevc copy|h264|hevc|vp8|vp9|mpeg2
+ -mpeg2 copy|h264|hevc|vp8|vp9|mpeg2
+ -mpeg4 copy|h264|hevc|vp8|vp9|mpeg2
+ -vc1 copy|h264|hevc|vp8|vp9|mpeg2
+ -vp8 copy|h264|hevc|vp8|vp9|mpeg2
+ -vp9 copy|h264|hevc|vp8|vp9|mpeg2
  -vc|-vcodec &lt;codec> # overwrites -h264|-hevc|-mpeg2
  -r &lt;n>           # fps
  -b &lt;n>           # constant bitrate for mp3, h264_omx
@@ -78,12 +79,9 @@ Automation
  --alog             # process log
  --aq               # process queue
  --ac               # check processed
+ --lsdel            # deletes processed records, marked to delete, use on your own risk
 Configuration /etc/vdr-transcode.conf
- -o vdr|mp4|mkv      # default vdr
- -aac_stereo_br|-aac_br &lt;br> # default 96k
- -aac_6ch_br &lt;br>    # default 256k
- -aac_vbr &lt;1-5>
- -opus_br &lt;kbit>     # 2ch br in kbit default 64
+ video configuration
  -g &lt;n>           # goplength default 50
  -crf &lt;n>         # quality h264 default 21, &lt; = better
  -quality &lt;n>     # vaapi h264 quality
@@ -94,13 +92,31 @@ Configuration /etc/vdr-transcode.conf
  -h264_br         # bitrate for h264_omx, -b works too
  -hevcenc hevc_nvenc|hevc_vaapi|libx265|libkvazaar
  -hevc_level &lt;level>
+ -hevc_profile &lt;profile>     # main|main10
+ -pix_fmt &lt;pix_fmt>          # e.g. yuv420p
+ audio configuration
+ -aac_stereo_br|-aac_br &lt;br> # default 96k
+ -aac_6ch_br &lt;br>    # default 256k
+ -aac_vbr &lt;1-5>
+ -opus_br &lt;kbit>     # 2ch br in kbit default 64
  -aaclib aac|libfdk_aac|libfaac # default aac
  -hwaccel cuvid|vaapi|vdpau
+ other 
+ -o vdr|mp4|mkv      # default vdr
  -vdr &lt;path_to_vdr>
  -ffmpeg &lt;path_to_ffmpeg>
  -ffprobe &lt;path_to_ffprobe>
  -mark &lt;mark>     # mark at the end of transcoded recordings
- -odir &lt;path>     # output directory</pre>
+ -odir &lt;path>     # output directory
+ -probesize &lt;n>   # probesize
+ -server_pid &lt;pid_file>      # default /var/run/vt_server.pid
+                             # for run as user use e.g. ~/vt_server.pid
+                             # deprecated, use -pid_dir
+ -pid_dir &lt;pid_path>         # default /var/log
+                             # for run as user use e.g. ~
+ -server_log &lt;log_file>      # default /var/log/vdr-transcode.log
+                             # for run as user use e.g. ~/vdr-transcode.log
+</pre>
 Das sieht erst mal kompliziert aus, ist aber ganz einfach (Eingabe für vdr-Aufnahmen im Aufnahmeverzeichnis):
 
 Eine vdr-Aufzeichnung nach mp4 exportieren: (Standard-Eingabe ist vdr)
