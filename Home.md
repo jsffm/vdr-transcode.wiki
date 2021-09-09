@@ -33,6 +33,7 @@ Input
  -tr &lt;track>   # DVD or AVCHD track
  -va &lt;seconds> # add video at end, only ts
  -ia &lt;file>|&lt;http> # second audio source
+ -ic <file>          # copy chapters from an other file
 Output
  -o vdr|mp4|mkv|ts|mp3 # default vdr
  -t &lt;n>       # length in seconds
