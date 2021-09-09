@@ -46,7 +46,6 @@ Output
 Video
  -vc|-vcodec &lt;codec> # Video Codec copy|h264|hevc|vp8|vp9|mpeg2
  -r &lt;n>           # fps
- -b &lt;n>           # constant bitrate for mp3, h264_omx
  -vf &lt;filter>     # video filter
  -maxr &lt;fps>      # max bitrate
  -crop &lt;w:h>
@@ -55,6 +54,7 @@ Video
  -scale &lt;w:h>|hd720|hd1080|qhd
  -aspect &lt;aspect> # 16:9|4:3
  --nohw           # no hardwaredecoding
+ -vb &lt;n>          # constant bitrate for h264_omx
 Audio
  -ac|-acodec [<str>=]<codec> # Audio Codec copy|eac3|aac|aac_he|aac_he_v2|opus
  -sel &lt;n-n,n>     # audio, subtitle stream select
