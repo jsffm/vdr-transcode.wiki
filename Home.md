@@ -43,13 +43,6 @@ Output
  --stat       # status
  --diag
 Video
- -h264 copy|h264|hevc|vp8|vp9|mpeg2
- -hevc copy|h264|hevc|vp8|vp9|mpeg2
- -mpeg2 copy|h264|hevc|vp8|vp9|mpeg2
- -mpeg4 copy|h264|hevc|vp8|vp9|mpeg2
- -vc1 copy|h264|hevc|vp8|vp9|mpeg2
- -vp8 copy|h264|hevc|vp8|vp9|mpeg2
- -vp9 copy|h264|hevc|vp8|vp9|mpeg2
  -vc|-vcodec &lt;codec> # overwrites -h264|-hevc|-mpeg2
  -r &lt;n>           # fps
  -b &lt;n>           # constant bitrate for mp3, h264_omx
@@ -82,6 +75,13 @@ Automation
  --lsdel            # deletes processed records, marked to delete, use on your own risk
 Configuration /etc/vdr-transcode.conf
  video configuration
+ -h264 copy|h264|hevc|vp8|vp9|mpeg2
+ -hevc copy|h264|hevc|vp8|vp9|mpeg2
+ -mpeg2 copy|h264|hevc|vp8|vp9|mpeg2
+ -mpeg4 copy|h264|hevc|vp8|vp9|mpeg2
+ -vc1 copy|h264|hevc|vp8|vp9|mpeg2
+ -vp8 copy|h264|hevc|vp8|vp9|mpeg2
+ -vp9 copy|h264|hevc|vp8|vp9|mpeg2
  -g &lt;n>           # goplength default 50
  -crf &lt;n>         # quality h264 default 21, &lt; = better
  -quality &lt;n>     # vaapi h264 quality
