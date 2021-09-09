@@ -60,7 +60,10 @@ Audio
  -sel &lt;n-n,n>     # audio, subtitle stream select
  --selb           # select best audio track
  -vol &lt;factor>|&lt;stream>=&lt;factor> # Volume
+ -ab &lt;n>          # constant bitrate for mp3, aac_stereo
  -lang &lt;str>=&lt;lang>[,&lt;str>=&lt;lang>]
+ -stro &lt;str>=&lt;ostr>[,&lt;str>=&lt;ostr>] # Streamorder
+       Sample: -stro 1=2,2=1 this should be a seperate step
 Automation
  --as &             # server start, search pathes in /etc/vdr-transcode-s.conf
  --ak               # server stop
