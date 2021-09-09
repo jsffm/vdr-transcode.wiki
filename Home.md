@@ -25,7 +25,7 @@ Folgende Parameter sind implementiert:
 <pre>
 gentoo vdr-2.4.5 # vt -h
 vt parameter
- -h &lt;-v|-a> # this
+ -h [-v|-a] # this
 Input
  -i &lt;file>|vdr|dvd[:&lt;track>]|&lt;http> # default vdr
  -dvd &lt;path>
