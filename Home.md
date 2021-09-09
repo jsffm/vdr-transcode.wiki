@@ -43,7 +43,7 @@ Output
  --stat       # status
  --diag
 Video
- -vc|-vcodec &lt;codec> # overwrites -h264|-hevc|-mpeg2
+ -vc|-vcodec &lt;codec> # Video Codec copy|h264|hevc|vp8|vp9|mpeg2
  -r &lt;n>           # fps
  -b &lt;n>           # constant bitrate for mp3, h264_omx
  -vf &lt;filter>     # video filter
@@ -55,12 +55,7 @@ Video
  -aspect &lt;aspect> # 16:9|4:3
  --nohw           # no hardwaredecoding
 Audio
- -ac3 copy|eac3|aac|aac_he|aac_he_v2|opus
- -ac3_stereo aac|aac_he
- -eac3 copy|aac|aac_he|aac_he_v2|opus
- -dts copy|ac3|eac3|aac|opus
- -mp2 copy|aac|aac_he|aac_he_v2|opus
- -mp3 copy|aac
+ -ac|-acodec [<str>=]<codec> # Audio Codec copy|eac3|aac|aac_he|aac_he_v2|opus
  -sel &lt;n-n,n>     # audio, subtitle stream select
  --selb           # select best audio track
  -vol &lt;factor>|&lt;stream>=&lt;factor> # Volume
@@ -96,6 +91,12 @@ Configuration /etc/vdr-transcode.conf
  -pix_fmt &lt;pix_fmt>          # e.g. yuv420p
  -hwaccel cuvid|vaapi|vdpau
  audio configuration
+ -ac3 copy|eac3|aac|aac_he|aac_he_v2|opus
+ -ac3_stereo aac|aac_he
+ -eac3 copy|aac|aac_he|aac_he_v2|opus
+ -dts copy|ac3|eac3|aac|opus
+ -mp2 copy|aac|aac_he|aac_he_v2|opus
+ -mp3 copy|aac
  -aac_stereo_br|-aac_br &lt;br> # default 96k
  -aac_6ch_br &lt;br>    # default 256k
  -aac_vbr &lt;1-5>
