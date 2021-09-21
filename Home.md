@@ -138,7 +138,7 @@ Aufzeichnung in mpeg2 nach h264 konvertieren um Platz zu sparen (mpeg2 -> h264 i
 
 Aufzeichnung nach hevc konvertieren um Platz zu sparen, derzeit nur mit NVIDIA-Karte mit encoder oder vaapi sinnvoll, per CPU sehr zeitaufwändig. Sinnvoll bei HD.
 
-<code>vt -h264 hevc</code>
+<code>vt -h264 hevc</code> oder <code>vt -vc hevc</code>
 
 Standard Vorgaben können in einer Datei <code>/etc/vdr-transcode.conf</code> eingetragen werden.
 
