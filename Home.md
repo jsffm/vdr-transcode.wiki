@@ -56,8 +56,8 @@ Video
  --nohw           # no hardwaredecoding
  -vb &lt;n>          # constant bitrate for h264_omx
 Audio
- -ac|-acodec [<str>=]<codec> # Audio Codec copy|eac3|aac|aac_he|aac_he_v2|opus
- -sel &lt;n-n,n>     # audio, subtitle stream select
+ -ac|-acodec [&lt;str>=]&lt;codec>   # Audio Codec copy|eac3|aac|aac_he|aac_he_v2|opus
+ -sel [&lt;file>:]&lt;n[-n][,n]>     # audio, subtitle stream select
  --selb           # select best audio track
  -vol &lt;factor>|&lt;stream>=&lt;factor> # Volume
  -ab &lt;n>          # constant bitrate for mp3, aac_stereo
