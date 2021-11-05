@@ -117,7 +117,7 @@ Configuration /etc/vdr-transcode.conf
  -server_pid &lt;pid_file>      # default /var/run/vt_server.pid
                              # for run as user use e.g. ~/vt_server.pid
                              # deprecated, use -pid_dir
- -pid_dir &lt;pid_path>         # default /var/log
+ -pid_dir &lt;pid_path>         # default /var/run
                              # for run as user use e.g. ~
  -server_log &lt;log_file>      # default /var/log/vdr-transcode.log
                              # for run as user use e.g. ~/vdr-transcode.log
