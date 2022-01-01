@@ -45,7 +45,7 @@ Output
  --diag
 Video
  -vc|-vcodec &lt;codec> # Video Codec copy|h264|hevc|vp8|vp9|mpeg2
- -r &lt;n>           # fps
+ -r &lt;n>           # fps, only when needed
  -vf &lt;filter>     # video filter
  -maxr &lt;fps>      # max bitrate
  -crop &lt;w:h>
@@ -103,7 +103,7 @@ Configuration /etc/vdr-transcode.conf
  -mp3 copy|aac
  -aac_stereo_br|-aac_br &lt;br> # default 96k
  -aac_6ch_br &lt;br>    # default 256k
- -aac_vbr &lt;1-5>
+ -aac_vbr &lt;1-5>      # experimental
  -opus_br &lt;kbit>     # 2ch br in kbit default 64
  -aaclib aac|libfdk_aac|libfaac # default aac
  other 
