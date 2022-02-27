@@ -64,6 +64,9 @@ Audio
  -lang &lt;str>=&lt;lang>[,&lt;str>=&lt;lang>]
  -stro &lt;str>=&lt;ostr>[,&lt;str>=&lt;ostr>] # Streamorder
        Sample: -stro 1=2,2=1 this should be a seperate step
+ -disp <str>=default|0[,...]       # -disposition <param>
+ -ch 2                             # 5.1 -> stereo
+ -skip <n> # default 10, inf() and analyze(): skip first <n> seconds
 Automation
  --as &             # server start, search pathes in /etc/vdr-transcode-s.conf
  --ak               # server stop
