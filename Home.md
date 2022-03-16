@@ -98,9 +98,9 @@ Configuration /etc/vdr-transcode.conf
  -hevcenc hevc_nvenc|hevc_vaapi|libx265|libkvazaar
  -hevc_level &lt;level>
  -hevc_profile &lt;profile>     # main|main10
+ -nvenc_preset &lt;preset>      # if you know, what you are doing
  -pix_fmt &lt;pix_fmt>          # e.g. yuv420p
  -hwaccel cuvid|vaapi|vdpau|-
- -nvenc_preset &lt;preset>      # if you know, what you are doing
  -libva i965|iHD
  audio configuration
  -ac3 copy|eac3|aac|aac_he|aac_he_v2|opus
