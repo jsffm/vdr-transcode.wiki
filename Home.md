@@ -85,10 +85,13 @@ Configuration /etc/vdr-transcode.conf
  -vp8 copy|h264|hevc|vp8|vp9|mpeg2
  -vp9 copy|h264|hevc|vp8|vp9|mpeg2
  -g &lt;n>           # goplength default 50
- -crf &lt;n>         # quality h264 default 21, &lt; = better
+ -crf &lt;n>         # quality h264 default 21, &lt; better &gt; smaller
+                    for h264_nvenc try 32
  -quality &lt;n>     # vaapi h264 quality
- -cq &lt;n>          # quality hevc default 28, &lt; = better
- -gq &lt;n>          # quality vp8 default 30, &lt; = better
+ -cq &lt;n>          # quality hevc default 28, &lt; better &gt; smaller
+                    for hevc_nvenc try 36
+ -gq &lt;n>          # quality vp8/9 default 30, &lt; better &gt; smaller
+                    for vp9_vaapi try 120
  -h264enc libx264|h264_nvenc|h264_vaapi|h264_omx
  -h264_level &lt;level> # default 4.1
  -h264_br         # bitrate for h264_omx, -b works too
@@ -96,10 +99,12 @@ Configuration /etc/vdr-transcode.conf
  -hevc_level &lt;level>
  -hevc_profile &lt;profile>     # main|main10
  -pix_fmt &lt;pix_fmt>          # e.g. yuv420p
- -hwaccel cuvid|vaapi|vdpau
+ -hwaccel cuvid|vaapi|vdpau|-
+ -nvenc_preset &lt;preset>      # if you know, what you are doing
+ -libva i965|iHD
  audio configuration
  -ac3 copy|eac3|aac|aac_he|aac_he_v2|opus
- -ac3_stereo aac|aac_he
+ -ac3_stereo aac|aac_he|-
  -eac3 copy|aac|aac_he|aac_he_v2|opus
  -dts copy|ac3|eac3|aac|opus
  -mp2 copy|aac|aac_he|aac_he_v2|opus
