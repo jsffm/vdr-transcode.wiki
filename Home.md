@@ -104,7 +104,7 @@ Configuration /etc/vdr-transcode.conf
  -libva i965|iHD
  audio configuration
  -ac3 copy|eac3|aac|aac_he|aac_he_v2|opus
- -ac3_stereo aac|aac_he|-
+ -ac3_stereo aac|aac_he|eac3|-
  -eac3 copy|aac|aac_he|aac_he_v2|opus
  -dts copy|ac3|eac3|aac|opus
  -mp2 copy|aac|aac_he|aac_he_v2|opus
