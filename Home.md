@@ -122,6 +122,7 @@ Configuration /etc/vdr-transcode.conf
  -mark &lt;mark>     # mark at the end of transcoded recordings
  -odir &lt;path>     # output directory
  -probesize &lt;n>   # probesize
+ No longer needed:
  -server_pid &lt;pid_file>      # default /var/run/vt_server.pid
                              # for run as user use e.g. ~/vt_server.pid
                              # deprecated, use -pid_dir
