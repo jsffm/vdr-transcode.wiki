@@ -20,7 +20,7 @@ Modularer Aufbau
 2 Ausgabe-Module vdr, Video-Datei mkv mp4
 
 
-Folgende Parameter sind implementiert:
+Folgende Parameter sind implementiert: **must be updated**
 
 <pre>
 gentoo vdr-2.4.5 # vt -h
