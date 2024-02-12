@@ -85,12 +85,12 @@ Configuration /etc/vdr-transcode.conf
  -vp8 copy|h264|hevc|vp8|vp9|mpeg2
  -vp9 copy|h264|hevc|vp8|vp9|mpeg2
  -g &lt;n>           # goplength default 50
- -crf &lt;n>         # quality h264 default 21, &lt; better &gt; smaller
+ -h264_q|-crf &lt;n> # quality h264 default 21, &lt; better &gt; smaller
                     for h264_nvenc default 32
  -quality &lt;n>     # vaapi h264 quality
- -cq &lt;n>          # quality hevc default 28, &lt; better &gt; smaller
+ -hevc_q|-cq &lt;n>  # quality hevc default 28, &lt; better &gt; smaller
                     for hevc_nvenc default 36
- -gq &lt;n>          # quality vp8/9 default 30, &lt; better &gt; smaller
+ -vp9_q|-gq &lt;n>   # quality vp8/9 default 30, &lt; better &gt; smaller
                     for vp9_vaapi try 120
  -h264enc libx264|h264_nvenc|h264_vaapi|h264_omx
  -h264_level &lt;level> # default 4.1
