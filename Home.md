@@ -42,6 +42,7 @@ Output
  --streams
  --inf
  --stat       # status
+ --p          # streams preview
  --diag
 Video
  -vc|-vcodec &lt;codec> # Video Codec copy|h264|hevc|vp8|vp9|mpeg2
@@ -75,6 +76,7 @@ Automation
  --aq               # process queue
  --ac               # check processed
  --lsdel            # deletes processed records, marked to delete, use on your own risk
+ --astat            # shows status like out_stat
 Configuration /etc/vdr-transcode.conf
  video configuration
  -h264 copy|h264|hevc|vp8|vp9|mpeg2
@@ -116,6 +118,9 @@ Configuration /etc/vdr-transcode.conf
  -aaclib aac|libfdk_aac|libfaac # default aac
  other 
  -o vdr|mp4|mkv|ts|mp3 # default vdr
+ --out_stat            # alternate output on screen
+ -out_stat log|stat    # alternate output on screen
+ -dvdvideo 1           # -f dvdvideo
  -vdr &lt;path_to_vdr>
  -ffmpeg &lt;path_to_ffmpeg>
  -ffprobe &lt;path_to_ffprobe>
