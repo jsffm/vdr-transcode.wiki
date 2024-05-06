@@ -76,7 +76,7 @@ Automation
  --aq               # process queue
  --ac               # check processed
  --lsdel            # deletes processed records, marked to delete, use on your own risk
- --astat            # shows status like out_stat
+ --astat            # show status like out_stat
 Configuration /etc/vdr-transcode.conf
  video configuration
  -h264 copy|h264|hevc|vp8|vp9|mpeg2
@@ -216,6 +216,8 @@ Debiannutzer finden [hier](https://www.deb-multimedia.org/) eine passende ffmpeg
 Aufzeichnungen werden durch eine Datei vt.conf gekennzeichnet, dort können Parameter zur Bearbeitung enthalten sein. Parameter können mit vt --conf <parameter> angelegt werden.
 
 Der Prozess wird mit <code>vt --as &</code> gestartet und kann mit <code>vt --ak</code> beendet werden.
+
+<code>vt --astat</code> Permanente Anzeige wie bei <code>--out_stat</code>
 
 Suchpfade werden in <code>/etc/vdr-transcode-s.conf</code> angelegt.
 
