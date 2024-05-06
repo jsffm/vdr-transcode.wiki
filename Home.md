@@ -80,6 +80,7 @@ Automation
 Configuration /etc/vdr-transcode.conf
  video configuration
  -h264 copy|h264|hevc|vp8|vp9|mpeg2
+ -h264_HD &lt;codec> # HD only
  -hevc copy|h264|hevc|vp8|vp9|mpeg2
  -mpeg2 copy|h264|hevc|vp8|vp9|mpeg2
  -mpeg4 copy|h264|hevc|vp8|vp9|mpeg2
