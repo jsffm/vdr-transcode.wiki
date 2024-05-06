@@ -154,6 +154,24 @@ Aufzeichnung nach hevc konvertieren um Platz zu sparen, derzeit nur mit NVIDIA-K
 
 <code>vt -h264 hevc</code> oder <code>vt -vc hevc</code>
 
+### Preview
+
+<code>--p</code>
+
+<pre>
+vdr3-2 2024-05-06.20.00.21-0.rec # vt --p -sel 4
+/usr/bin/lspci
+Stream #0:0[0x65]: Video: h264 (Main) ([27][0][0][0] / 0x001B), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 50 fps, 50 tbr, 90k tbn
+Stream #0:1[0x66](deu): Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 192 kb/s
+Stream #0:2[0x67](mis): Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 128 kb/s
+Stream #0:3[0x68](qks): Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 192 kb/s
+Stream #0:4[0x69](deu): Audio: ac3 (AC-3 / 0x332D4341), 48000 Hz, stereo, fltp, 448 kb/s
+Stream #0:5[0x6a](deu): Subtitle: dvb_subtitle ([6][0][0][0] / 0x0006) (hearing impaired)
+hwaccel=cuvid
+0: h264 -> 0: hevc hevc_nvenc
+4: deu ac3 -> 1: aac
+==> ../2024-05-06.20.00.21-1.rec</pre>
+
 Standard Vorgaben können in einer Datei <code>/etc/vdr-transcode.conf</code> eingetragen werden.
 
 ## Installation:
