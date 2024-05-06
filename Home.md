@@ -172,6 +172,29 @@ hwaccel=cuvid
 4: deu ac3 -> 1: aac
 ==> ../2024-05-06.20.00.21-1.rec</pre>
 
+### Alternative Ausgabe
+
+Eintrag in die Konfiguration.
+<code>--out_stat</code> oder <code>-out_stat stat</code>
+Start mit Status-Anzeige statt Protokoll
+
+<code>-out_stat log</code>
+Start mit Protokoll
+
+es kann jederzeit mit zwischen Status und Protokoll umgeschaltet werden.
+
+<pre>
+../2024-05-06.20.00.21-1.rec/logfile
+Duration: 00:16:45, fps=50 WDR HD Köln (S)
+fps=434 time=00:09:10 54% 8.69x
+Size: 1951156 -> 156782 8%
+Est: 00:00:52
+
+Avail
+  65G
+
+s=stat, l=log, q=quiet, h=halt, p=suspend, r=resume</pre>
+
 Standard Vorgaben können in einer Datei <code>/etc/vdr-transcode.conf</code> eingetragen werden.
 
 ## Installation:
