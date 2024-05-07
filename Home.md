@@ -116,6 +116,7 @@ Configuration /etc/vdr-transcode.conf
  -aac_6ch_br &lt;br>    # default 256k
  -aac_vbr &lt;1-5>      # experimental
  -opus_br &lt;kbit>     # 2ch br in kbit default 64
+ -chan_sel &lt;chan_id>=&lt;str>[,&lt;str>]
  -aaclib aac|libfdk_aac|libfaac # default aac
  other 
  -o vdr|mp4|mkv|ts|mp3 # default vdr
