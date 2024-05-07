@@ -181,6 +181,7 @@ hwaccel=cuvid
 ### Alternative Ausgabe
 
 Eintrag in die Konfiguration.
+
 <code>--out_stat</code> oder <code>-out_stat stat</code>
 Start mit Status-Anzeige statt Protokoll
 
