@@ -72,14 +72,14 @@ Automation
  --as &             # server start, search pathes in /etc/vdr-transcode-s.conf
  --ak               # server stop
  --conf &lt;parameter> # mark for processing
- --alog             # process log
- --aq               # process queue
- --ac               # check processed
- --lsdel            # deletes processed records, marked to delete, use on your own risk
  --confr            # mark recursiv gt min_br
  -min_br &lt;min_br>
  -confr &lt;min_br>    # mark recursiv gt min_br
  -confsz &lt;min_size>[M|G] # find recursiv gt min_size for marking
+ --alog             # process log
+ --aq               # process queue
+ --ac               # check processed
+ --rmdel            # deletes processed records, marked to delete, use on your own risk
  --astat            # show status like out_stat
 Configuration /etc/vdr-transcode.conf
  video configuration
