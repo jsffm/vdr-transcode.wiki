@@ -197,6 +197,19 @@ Avail
 
 s=stat, l=log, q=quiet, h=halt, p=suspend, r=resume</pre>
 
+### Channel select
+
+<code>-chan_sel &lt;chan_id>=&lt;str>[,&lt;str>]</code>
+
+Select Audiostream für bestimmte Sender
+
+z.B.
+
+<pre>
+-chan_sel S19.2E-1-1007-4914=1,3 # ServusTV HD Deutschland
+-chan_sel S19.2E-1-1021-28332=4 # WDR HD Köln
+</pre>
+
 Standard Vorgaben können in einer Datei <code>/etc/vdr-transcode.conf</code> eingetragen werden.
 
 ## Installation:
