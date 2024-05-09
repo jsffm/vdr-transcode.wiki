@@ -166,7 +166,6 @@ Aufzeichnung nach hevc konvertieren um Platz zu sparen, derzeit nur mit NVIDIA-K
 
 <pre>
 vdr3-2 2024-05-06.20.00.21-0.rec # vt --p -sel 4
-/usr/bin/lspci
 Duration: 00:16:45.02, start: 62263.117500, bitrate: 15900 kb/s
 Stream #0:0[0x65]: Video: h264 (Main) ([27][0][0][0] / 0x001B), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 50 fps, 50 tbr, 90k tbn
 Stream #0:1[0x66](deu): Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 192 kb/s
