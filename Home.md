@@ -194,9 +194,9 @@ es kann jederzeit mit zwischen Status und Protokoll umgeschaltet werden.
 <pre>
 ../2024-05-06.20.00.21-1.rec/logfile
 Duration: 00:16:45, fps=50 WDR HD Köln (S)
-fps=434 time=00:09:10 54% 8.69x
-Size: 1951156 -> 156782 8%
-Est: 00:00:52
+fps=464 time=00:09:01 53% 9.29x
+Size: 1.9G -> 152.5M 7%
+Est: 00:00:50
 
 Avail
   65G
