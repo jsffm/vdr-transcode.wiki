@@ -203,6 +203,12 @@ Avail
 
 s=stat, l=log, q=quiet, h=halt, p=suspend, r=resume</pre>
 
+In Entwicklung:
+
+Ausgabe über dialog
+
+![dialog](https://private-user-images.githubusercontent.com/11216618/333836965-bcf78300-2d12-4bf0-a470-25b689c97ac4.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTY4NDk2MDMsIm5iZiI6MTcxNjg0OTMwMywicGF0aCI6Ii8xMTIxNjYxOC8zMzM4MzY5NjUtYmNmNzgzMDAtMmQxMi00YmYwLWE0NzAtMjViNjg5Yzk3YWM0LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA1MjclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNTI3VDIyMzUwM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThjZWVjZGQxOTIxYzU2N2NlMzZiNjk4MTgwMDE5N2ZlZjkyZWQwOTRjNzY5NmE3YTA3ZWU4NjYwOWMwM2VjZDkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.SojMP-gXt9ESGtHd_6GsmlVdaZwtFUUUEqf3UxfG2Yo)
+
 ### Channel select
 
 <code>-chan_sel &lt;chan_id>=&lt;str>[,&lt;str>]</code>
