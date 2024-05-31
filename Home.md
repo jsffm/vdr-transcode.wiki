@@ -81,6 +81,7 @@ Automation
  --ac               # check processed
  --rmdel            # deletes processed records, marked to delete, use on your own risk
  --astat            # show status like out_stat
+ --aplay            # like --ac with play
 Configuration /etc/vdr-transcode.conf
  video configuration
  -h264 copy|h264|hevc|vp8|vp9|mpeg2
