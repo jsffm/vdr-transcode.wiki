@@ -210,6 +210,8 @@ Ausgabe über dialog
 
 ![dialog2](https://github.com/jsffm/vdr-transcode/assets/11216618/75c7ab86-b237-46f9-a0d9-dc0198b5b150)
 
+Mit d kann zwischen Ausgabe über dialog und Textausgabe umgeschaltet werden.
+
 ### Channel select
 
 <code>-chan_sel &lt;chan_id>=&lt;str>[,&lt;str>]</code>
