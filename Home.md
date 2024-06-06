@@ -204,11 +204,11 @@ Avail
 
 s=stat, l=log, q=quiet, h=halt, p=suspend, r=resume</pre>
 
-In Entwicklung:
-
 Ausgabe über dialog
 
-![dialog2](https://github.com/jsffm/vdr-transcode/assets/11216618/75c7ab86-b237-46f9-a0d9-dc0198b5b150)
+<code>-dialog 1</code>
+
+![dialog3](https://github.com/jsffm/vdr-transcode/assets/11216618/8b32f0fa-b5ea-4007-a8fb-dd19d1e715ec)
 
 Mit d kann zwischen Ausgabe über dialog und Textausgabe umgeschaltet werden.
 
