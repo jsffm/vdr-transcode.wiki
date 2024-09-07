@@ -261,6 +261,16 @@ vdr-transcode {
     hevc : x() { /bin/echo -vc hevc > $1/vt.conf; }; x
     inf : x() { /usr/local/bin/vt -i $1 --inf; }; x
     }</pre>
+
+## postproc
+
+<code>-postproc &lt;myscript></code>
+
+Es werden zwei Parameter übergeben:
+
+p1 = destpath
+
+p2 = newcodec
 ## Links
 
 https://www.vdr-portal.de/forum/index.php?thread/133225-vdr-transcode-swiss-knife-for-transcoding/
