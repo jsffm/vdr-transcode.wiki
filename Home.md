@@ -180,6 +180,8 @@ hwaccel=cuvid
 4: deu ac3 -> 1: aac
 ==> ../2024-05-06.20.00.21-1.rec</pre>
 
+<pre>answer n=cancel, a=add vt.conf incl. paramters</pre>
+
 ### Alternative Ausgabe
 
 Eintrag in die Konfiguration.
