@@ -243,6 +243,8 @@ Für die verkürzte Eingabe muss ein symb. link angelegt werden:
 
 Debiannutzer finden [hier](https://www.deb-multimedia.org/) eine passende ffmpeg-Version, die auch libfdk_aac enthält
 
+Freebsd benötigt coreutils
+
 ## Automation:
 
 Aufzeichnungen werden durch eine Datei vt.conf gekennzeichnet, dort können Parameter zur Bearbeitung enthalten sein. Parameter können mit vt --conf <parameter> angelegt werden.
