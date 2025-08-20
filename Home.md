@@ -264,6 +264,7 @@ vdr-transcode {
     touch : x() { /usr/bin/touch $1/vt.conf; }; x
     hevc : x() { /bin/echo -vc hevc > $1/vt.conf; }; x
     inf : x() { /usr/local/bin/vt -i $1 --inf; }; x
+    logfile : x() { [ -e $1/logfile ] && tail -n 15 $1/logfile; }; x
     }</pre>
 
 ## postproc
